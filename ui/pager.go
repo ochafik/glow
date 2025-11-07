@@ -454,6 +454,9 @@ func glamourRender(m pagerModel, markdown string) (string, error) {
 		return "", fmt.Errorf("error rendering markdown: %w", err)
 	}
 
+	// Add clickable hyperlinks if enabled
+	out = utils.AddHyperlinks(out, markdown, m.common.cfg.EnableHyperlinks)
+
 	if isCode {
 		out = strings.TrimSpace(out)
 	}

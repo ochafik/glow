@@ -10,6 +10,7 @@ type Config struct {
 	GlamourStyle     string `env:"GLAMOUR_STYLE"`
 	EnableMouse      bool
 	PreserveNewLines bool
+	EnableHyperlinks bool `env:"GLOW_ENABLE_HYPERLINKS" envDefault:"true"`
 
 	// Working directory or file path
 	Path string
